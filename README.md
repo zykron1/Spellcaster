@@ -1,6 +1,8 @@
 # Spellcaster
 
 A gesture-based wave defense game. Draw spells with your mouse to defeat incoming enemies, or wave a physical wand at your screen.
+Made in collaboration with Ro. `https://github.com/ro-devnani` at Hack Club's Outpost Hackathon.
+
 ![irl](images/irl.png)
 
 Built for the [Hack Club Outpost Hackathon](https://outpost.hackclub.com).
