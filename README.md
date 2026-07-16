@@ -1,4 +1,4 @@
-# Outpost-26
+# Spellcaster
 
 A gesture-based wave defense game. Draw spells with your mouse to defeat incoming enemies, or wave a physical wand at your screen.
 ![irl](images/irl.png)
