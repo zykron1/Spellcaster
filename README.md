@@ -7,6 +7,9 @@ Made in collaboration with [Ro Devnani](https://github.com/ro-devnani) at Hack C
 
 Built for the [Hack Club Outpost Hackathon](https://outpost.hackclub.com).
 
+## Video Demo
+[https://youtu.be/YRvtDWZ-2TE](url)
+
 ## How it works
 
 Enemies creep toward you. Each one carries a symbol: `|` `-` `↻` `↺`. Draw the matching gesture to strip their shields. Lose all 100 HP and it's game over.
